@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Anonymous+Pro:ital,wght@0,400;0,700;1,400;1,700&family=Jost:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+/* Custom Scrollbar */
+.custom-scroller::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scroller::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.custom-scroller::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.5); /* violet-400 */
+  border-radius: 10px;
+}
+
+.custom-scroller::-webkit-scrollbar-thumb:hover {
+  background: rgba(167, 139, 250, 0.8);
+}
